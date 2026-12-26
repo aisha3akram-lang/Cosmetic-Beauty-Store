@@ -1,0 +1,6 @@
+{
+  "name": "Cosmetic Beauty Store",
+  "description": "Your daily dose of authentic beauty, delivered across Pakistan. A minimalist luxury cosmetics boutique featuring 37 beauty essentials across 7 categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
